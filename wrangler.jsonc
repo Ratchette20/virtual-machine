@@ -1,0 +1,23 @@
+{
+  "name": "anime-tracker-image-fixer",
+  "main": "src/index.js",
+  "compatibility_date": "2025-06-01",
+  "observability": { "enabled": true },
+
+  // Toutes les 30 minutes (heure UTC)
+  "triggers": { "crons": ["*/30 * * * *"] },
+
+  // Réglages NON secrets (visibles dans le dépôt public). Les clés vont dans les secrets Cloudflare.
+  "vars": {
+    // "1" = test : le Worker lit et réfléchit mais n'écrit RIEN. Passe à "0" quand les résultats te plaisent.
+    "DRY_RUN": "1",
+    "FIREBASE_PROJECT": "anime-tracker-1894a",
+    "GEMINI_MODEL": "gemini-2.5-flash",
+    "MAX_PER_RUN": "4",
+    "MAX_ATTEMPTS": "3",
+    "RETRY_AFTER_HOURS": "24",
+    "MIN_CONFIDENCE": "0.8",
+    "SUBREQUEST_BUDGET": "40",
+    "USE_URL_CONTEXT": "0"
+  }
+}

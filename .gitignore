@@ -1,0 +1,8 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+# Ne JAMAIS publier une clé de compte de service (le dépôt est public)
+*firebase-adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
